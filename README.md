@@ -71,10 +71,4 @@ Smart-Shopping-Trolley/
 ├── delay.h
 ├── uart.h
 ├── rfid.h
-├── Makefile
-│
-├── Circuit_Diagram/
-│
-├── Images/
-│
 └── README.md
